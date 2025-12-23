@@ -90,7 +90,7 @@ nav {
 
 
 .hero {
-    background-color: #c163ec;
+    background-color:  #fcfcfc;
     color: rgb(10, 10, 10);
     padding: 80px 0;
     text-align: center;
@@ -229,4 +229,5 @@ footer {
 
 footer p {
     margin-bottom: 10px;
+
 }
